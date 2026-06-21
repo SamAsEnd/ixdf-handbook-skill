@@ -1,24 +1,22 @@
-# Frontend library overview
+# Frontend reference overview
 
-Overview of IxDF's frontend library (handbook.ixdf.org `/library/frontend/`). The
-convention pages (JS, JSDoc, CSS, Vue) have dedicated verbatim references; the
-supplementary pages are summarized here with links back to the handbook.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org `/library/frontend/`).
 
-Source pages: `README.html`, `conventions--js.html`, `conventions--jsdoc.html`,
-`conventions--vuejs.html`, `conventions--css.html`, `clean-code-js.html`,
-`use-the-platform.html`, `literature.html`.
+The JS, JSDoc, CSS, and Vue conventions have dedicated reference files; the
+supplementary frontend material (Clean Code, #UseThePlatform, recommended
+reading) is summarized here with links back to the source.
 
-## Library contents
+## Contents
 
-- **JavaScript conventions** → see `js.md` (verbatim)
-- **JSDoc conventions** → see `jsdoc.md` (verbatim)
-- **Vue.js conventions** → see `vuejs.md` (verbatim)
-- **CSS conventions** → see `css.md` (verbatim)
+- **JavaScript conventions** → see `js.md`
+- **JSDoc conventions** → see `jsdoc.md`
+- **Vue.js conventions** → see `vuejs.md`
+- **CSS conventions** → see `css.md`
 - **Clean Code Principles for JavaScript** — summarized below
 - **#UseThePlatform** — summarized below
-- **Literature** — summarized below
+- **Recommended reading** — summarized below
 
-## Clean code JavaScript: IxDF Way!
+## Clean Code for JavaScript
 
 `https://handbook.ixdf.org/library/frontend/clean-code-js.html`
 
@@ -49,11 +47,11 @@ heavy abstractions. Curated resources:
 - What PWA Can Do Today
 - Plain Vanilla
 
-## Literature (front-end)
+## Recommended reading (front-end)
 
 `https://handbook.ixdf.org/library/frontend/literature.html`
 
-IxDF expects frontend developers to study the whole library. Highlights:
+A curated reading list for frontend developers. Highlights:
 
 - **Backend foundations** for frontend devs: Laravel Blade (`@extend`, `@include`, `@component`, `@section`, `@push`, `@foreach`, `@if`; escaped `{{ }}` vs unescaped `{!! !!}`).
 - **Frontend foundations**: *Clean Code: JavaScript*; *Eloquent JavaScript*; *Refactoring* (Martin Fowler, 2nd ed.); *Learning JavaScript Design Patterns* (Addy Osmani); *CSS Secrets* (Lea Verou); BEM methodology (MindBEMding, BEM 101); KISS, YAGNI & DRY; optional *High Performance Browser Networking*.

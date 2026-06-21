@@ -1,18 +1,17 @@
-# IxDF's JavaScript Conventions
+# JavaScript coding conventions
 
-> Verbatim from handbook.ixdf.org `/library/frontend/conventions--js.html`.
-> Code examples are reproduced exactly — the precise style is the point.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org). Rules and code examples preserved.
 > This document extends the Clean code principles for JavaScript (see `frontend.md`).
 
 ## Browser support
 
-Support evergreen browsers only, usually all versions released latest 3 years (depends on info from Google Analytics).
+Support evergreen browsers only, usually all versions released in the latest 3 years (depends on analytics).
 
 ## Code style
 
-Our code-styling rules are based on `eslint:recommended` rules.
-We also use some ESLint plugins to extend these rules.
-You can check all our custom rules at the `.eslintrc.js` file.
+Code-styling rules are based on `eslint:recommended` rules.
+Use ESLint plugins to extend these rules.
+Keep custom rules in an `.eslintrc.js` file.
 
 ## Docblocks
 
@@ -150,9 +149,9 @@ Destructuring is precious for passing around configuration-like objects.
 
 ## Promise
 
-We actively use `async/await` in our code.
+Use `async/await` actively.
 So for promises the recommended approach is to use async/await instead of `Promise.then()`.
-The Reason for using async/await is that it's clean and has an easy-to-read syntax.
+The reason for using async/await is that it's clean and has an easy-to-read syntax.
 
 ```js
 try {
@@ -162,7 +161,7 @@ try {
 }
 ```
 
-Or with our custom fetch promise
+Or with a custom fetch promise
 
 ```js
 const response = await getHttpClient()
@@ -176,7 +175,7 @@ if (response) {
 ## Interacting with the DOM
 
 Many times we will need to select DOM elements in our JS, there can be multiple approaches for getting the DOM element.
-But for consistency and clarity purposes, we SHOULD use data attributes as selectors.
+But for consistency and clarity purposes, you SHOULD use data attributes as selectors.
 
 ```html
 <div class="card" data-course-card>...</div>

@@ -1,11 +1,10 @@
-# IxDF's CSS conventions
+# CSS coding conventions
 
-> Verbatim from handbook.ixdf.org `/library/frontend/conventions--css.html`.
-> Code examples are reproduced exactly — the precise style is the point.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org). Rules and code examples preserved.
 
 ## PostCSS
 
-We use `postcss-preset-env` and CSS features from stage 3+.
+Use `postcss-preset-env` and CSS features from stage 3+.
 
 ### Reduce the cognitive load
 
@@ -15,14 +14,14 @@ We use `postcss-preset-env` and CSS features from stage 3+.
 
 ## CSS Class Naming conventions
 
-We use ITCSS: superset of BEM CSS methodology.
+Use ITCSS: a superset of the BEM CSS methodology.
 
 - ITCSS architecture
 - ITCSS: Harry Roberts - Managing CSS Projects with ITCSS (video)
 - BEM quick-start
 - Battling BEM CSS: 10 Common Problems And How To Avoid Them
 
-Additionally, we prefer to use camelCase, as follows:
+Additionally, prefer camelCase, as follows:
 
 ```css
 .blockName {
@@ -35,7 +34,7 @@ Additionally, we prefer to use camelCase, as follows:
 
 ## Utility classes
 
-Along with our BEM-based classes, we have our utility classes. For all components and page specific classes we use BEM but when it comes to utility classes we have chosen to follow Tailwind 3. This makes it easier for any new developer to come in to our project and know classnames without even having to go through our docs. Examples of utility classes
+Along with BEM-based classes, use utility classes. For all components and page-specific classes use BEM, but for utility classes follow Tailwind 3. This makes it easier for any new developer to come into the project and know classnames without even having to go through the docs. Examples of utility classes
 
 ```html
 <div class="flex justify-center">

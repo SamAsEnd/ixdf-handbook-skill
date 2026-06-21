@@ -1,7 +1,6 @@
-# IxDF's SQL conventions
+# SQL coding conventions
 
-> Verbatim from handbook.ixdf.org `/library/backend/conventions--sql.html`.
-> Code examples are reproduced exactly — the precise style is the point.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org). Rules and code examples preserved.
 
 ## DATETIME vs TIMESTAMP vs biginteger
 

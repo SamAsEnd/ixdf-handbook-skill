@@ -1,21 +1,20 @@
-# Backend library overview
+# Backend reference overview
 
-Overview of IxDF's backend library (handbook.ixdf.org `/library/backend/`). The
-two convention pages have dedicated verbatim references; the supplementary
-pages are summarized here with links back to the handbook.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org `/library/backend/`).
 
-Source pages: `README.html`, `conventions--php.html`, `conventions--laravel.html`,
-`clean-code-php.html`, `SOLID.html`, `literature.html`.
+The PHP and Laravel conventions have dedicated reference files; the
+supplementary backend material (Clean Code, SOLID, recommended reading) is
+summarized here with links back to the source.
 
-## Library contents
+## Contents
 
-- **PHP conventions** → see `php.md` (verbatim)
-- **Laravel conventions** → see `laravel.md` (verbatim)
+- **PHP conventions** → see `php.md`
+- **Laravel conventions** → see `laravel.md`
 - **Clean Code Principles for PHP** — summarized below
 - **S.O.L.I.D. Principles for PHP** — summarized below
-- **Literature** — summarized below
+- **Recommended reading** — summarized below
 
-## Clean Code PHP: IxDF Way!
+## Clean Code for PHP
 
 `https://handbook.ixdf.org/library/backend/clean-code-php.html`
 
@@ -47,11 +46,11 @@ has many before/after code examples. Sections:
 Each principle on the page has a worked PHP example and a conclusion. Read the
 full page when designing class structure or reviewing architecture.
 
-## Literature (back-end)
+## Recommended reading (back-end)
 
 `https://handbook.ixdf.org/library/backend/literature.html`
 
-Curated reading list IxDF expects backend developers to study. Highlights:
+A curated reading list for backend developers. Highlights:
 
 - Classic programming: *Clean Code* (Robert C. Martin) and/or *Code Complete, 2nd ed.* (Steve McConnell).
 - Framework: official Laravel documentation.

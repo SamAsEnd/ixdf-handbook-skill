@@ -1,11 +1,10 @@
-# IxDF's PHP conventions
+# PHP coding conventions
 
-> Verbatim from handbook.ixdf.org `/library/backend/conventions--php.html`.
-> Code examples are reproduced exactly — the precise style is the point.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org). Rules and code examples preserved.
 
 ## Introduction
 
-IxDF's PHP coding guidelines favor a Java-like approach: less magic, more types.
+These PHP coding guidelines favor a Java-like approach: less magic, more types.
 We prioritize explicit, strongly-typed code to enhance clarity, IDE support, and static analysis capabilities.
 
 Key principles:
@@ -19,13 +18,13 @@ It focuses on our specific conventions and rationale, rather than explaining bas
 
 ## Code Style and Tools
 
-IxDF adheres to [PER Coding Style 2.0](https://www.php-fig.org/per/coding-style/),
+This standard adheres to [PER Coding Style 2.0](https://www.php-fig.org/per/coding-style/),
 extended with rules from [Slevomat Coding Standard](https://github.com/slevomat/coding-standard),
 [PHP Coding Standards Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) and select guidelines from Spatie's Laravel PHP style guide.
 
 ### Tools
 
-IxDF uses automated tools to check our code on CI:
+Use automated tools to check code on CI:
 
 - PHP-CS-Fixer (fast and stable)
 - PHPCS (extendable and customizable)
@@ -99,8 +98,8 @@ Use advanced PHPDoc syntax to describe traversable types:
 /** @return array{foo: string, optional?: int} */
 ```
 
-We use the IxDF coding-standard package to enforce setting the type of the key and value in the
-iterable types using phpcs with `SlevomatCodingStandard.TypeHints.*` rules.
+Use a coding-standard package (phpcs rules) to enforce setting the type of the key and value in the
+iterable types — e.g. the `SlevomatCodingStandard.TypeHints.*` rules.
 
 ### Generic Types and Templates
 
@@ -268,7 +267,7 @@ Remember: `assert()` may be disabled in production. Use exceptions for critical 
 > and that indicate some programming errors if not or to check for the presence of certain features
 > like extension functions or certain system limits and features.
 
-Current status of `assert()` on production: **ENABLED**.
+Decide per project whether `assert()` is enabled in production, and document it.
 
 ## Regular Expressions
 

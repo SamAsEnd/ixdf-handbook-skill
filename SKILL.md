@@ -1,19 +1,18 @@
 ---
-name: ixdf-handbook
+name: coding-conventions
 description: >-
-  IxDF's open handbook for Laravel + JavaScript developers: coding conventions
-  for PHP, Laravel, SQL, JS, JSDoc, and CSS, plus the team's "Zen Code"
-  engineering philosophy. Use whenever writing, reviewing, or refactoring
-  backend (PHP/Laravel/SQL) or frontend (JS/CSS) code in an IxDF codebase, when
-  checking code against IxDF style, or when the user references IxDF
-  conventions, the handbook, or "how IxDF does X".
+  Coding conventions and best practices for PHP, Laravel, SQL, JavaScript,
+  JSDoc, CSS, and Vue.js web projects. Use whenever writing, reviewing, or
+  refactoring backend (PHP/Laravel/SQL) or frontend (JS/CSS/Vue) web code, or
+  when checking code against these standards. Adapted from the IxDF Open
+  Handbook.
 ---
 
-# IxDF Handbook
+# Coding conventions
 
-Coding conventions and engineering practices from the Interaction Design
-Foundation's open handbook (handbook.ixdf.org), packaged so you apply IxDF
-style when working in an IxDF-style Laravel + JavaScript codebase.
+Coding conventions and engineering practices for Laravel + JavaScript web
+projects, packaged so you apply a consistent standard when writing or reviewing
+backend (PHP/Laravel/SQL) and frontend (JS/JSDoc/CSS/Vue) code.
 
 ## How to use this skill
 
@@ -22,8 +21,7 @@ review, or refactor code in an area, read the matching reference file** and
 follow it — the exact style (naming, casing, code formatting, good/bad
 examples) is the point, so match it rather than paraphrasing from memory.
 
-When reviewing or being asked "how does IxDF do X", cite the specific rule from
-the relevant reference.
+When reviewing, cite the specific rule from the relevant reference.
 
 ## When to read which reference
 
@@ -37,13 +35,12 @@ the relevant reference.
 | CSS / PostCSS (ITCSS + BEM, utility classes, naming) | `references/css.md` |
 | Vue.js components (SFCs, props, naming, templates) | `references/vuejs.md` |
 | The "why" — engineering philosophy & code-review mindset | `references/zen-code.md` |
-| Backend library at large (Clean Code PHP, SOLID, literature) | `references/backend.md` |
-| Frontend library at large (Clean Code JS, #UseThePlatform, literature) | `references/frontend.md` |
+| Backend reference at large (Clean Code PHP, SOLID, recommended reading) | `references/backend.md` |
+| Frontend reference at large (Clean Code JS, #UseThePlatform, recommended reading) | `references/frontend.md` |
 
 For a cross-cutting task (e.g. a Laravel feature with a Vue component and a
 migration), read each relevant reference. For a code review, also skim
-`references/zen-code.md` — IxDF reviews are "ultimately constructive" and
-quality-focused.
+`references/zen-code.md` — reviews should be constructive and quality-focused.
 
 ## Conventions at a glance
 
@@ -68,14 +65,18 @@ These are pointers, not the full rules — open the reference before applying.
 - **Vue** — multi-word PascalCase component names, detailed prop definitions,
   `:key` with `v-for`, always use directive shorthands, `<script>`/`<template>`/`<style>`
   order. (`vuejs.md`)
-- **Zen Code** — product-centric, never compromise on quality; do it, then do
-  it right, then do it better; boy-scout & broken-windows; self-documenting
-  code + tests as the missing documentation. (`zen-code.md`)
+- **Engineering philosophy** — product-centric, never compromise on quality;
+  do it, then do it right, then do it better; boy-scout & broken-windows;
+  self-documenting code + tests as the missing documentation. (`zen-code.md`)
 
 ## Scope
 
-This skill covers IxDF's published backend (PHP, Laravel, SQL) and frontend
-(JS, JSDoc, CSS, Vue) coding conventions plus the Zen Code philosophy. It does
-not cover the handbook's non-engineering guides (OKRs, onboarding, people
-operations, roles). Don't invent rules that aren't in the references; if a
-topic isn't covered, say so and fall back to general best practice.
+This skill covers backend (PHP, Laravel, SQL) and frontend (JS, JSDoc, CSS,
+Vue) coding conventions plus the engineering philosophy. Don't invent rules
+that aren't in the references; if a topic isn't covered, say so and fall back
+to general best practice.
+
+## Source
+
+Conventions adapted from the IxDF Open Handbook (handbook.ixdf.org), © Interaction
+Design Foundation. See `README.md` for details.

@@ -1,33 +1,33 @@
-# ixdf-handbook skill
+# coding-conventions skill
 
 A distributable [Claude skill](https://docs.claude.com/en/docs/claude-code/skills)
-that packages the **Interaction Design Foundation (IxDF) Open Handbook** —
-their Laravel + JavaScript coding conventions and engineering practices — so
-Claude applies IxDF style when writing, reviewing, or refactoring code in an
-IxDF-style codebase.
+that packages a general **coding standard for web projects** — PHP, Laravel,
+SQL, JavaScript, JSDoc, CSS, and Vue.js — so Claude applies a consistent style
+when writing, reviewing, or refactoring code. The conventions are adapted from
+the Interaction Design Foundation (IxDF) Open Handbook (see **Source** below).
 
 ## What's inside
 
 - **`SKILL.md`** — the skill entry point: scope, when to read which reference,
   and conventions at a glance.
 - **`references/`** — the detail, one file per area, loaded on demand:
-  - `php.md`, `laravel.md`, `sql.md` — backend conventions (verbatim)
-  - `js.md`, `jsdoc.md`, `css.md`, `vuejs.md` — frontend conventions (verbatim)
-  - `zen-code.md` — the IxDF "Zen Code" engineering philosophy
-  - `backend.md`, `frontend.md` — library overviews (Clean Code PHP/JS, SOLID,
-    #UseThePlatform, literature), summarized with links
+  - `php.md`, `laravel.md`, `sql.md` — backend conventions
+  - `js.md`, `jsdoc.md`, `css.md`, `vuejs.md` — frontend conventions
+  - `zen-code.md` — engineering philosophy (code-review mindset)
+  - `backend.md`, `frontend.md` — reference overviews (Clean Code PHP/JS, SOLID,
+    #UseThePlatform, recommended reading), summarized with links
 
-Convention pages keep their code examples verbatim, because the exact style is
-the point.
+The convention files preserve their good/bad code examples, because the exact
+style is the point.
 
 ## Source
 
-All content is sourced from the IxDF Open Handbook at
+Conventions are adapted from the IxDF Open Handbook at
 <https://handbook.ixdf.org/> (the convention pages under `/library/backend/`
-and `/library/frontend/`, plus the "IxDF Zen Code" graphic). Conventions
-were **fetched on 2026-06-21**. Content is © Interaction Design Foundation;
-this repo packages it for use as a Claude skill. Re-fetch periodically to stay
-in sync with the live handbook.
+and `/library/frontend/`, plus the IxDF "Zen Code"), **fetched on 2026-06-21**.
+The original content is © Interaction Design Foundation; this repo adapts and
+packages it as a general-purpose Claude skill. Re-fetch periodically to stay in
+sync with the upstream handbook.
 
 ## Install
 
@@ -39,10 +39,10 @@ Copy or symlink the skill into the project's `.claude/skills/` directory:
 
 ```bash
 # Copy
-cp -r /path/to/ixdf-handbook-skill /your/project/.claude/skills/ixdf-handbook
+cp -r /path/to/ixdf-handbook-skill /your/project/.claude/skills/coding-conventions
 
 # …or symlink (keeps it in sync with this repo)
-ln -s /path/to/ixdf-handbook-skill /your/project/.claude/skills/ixdf-handbook
+ln -s /path/to/ixdf-handbook-skill /your/project/.claude/skills/coding-conventions
 ```
 
 ### For all your projects
@@ -51,13 +51,13 @@ Install it into your personal skills directory so it's available everywhere:
 
 ```bash
 # Copy
-cp -r /path/to/ixdf-handbook-skill ~/.claude/skills/ixdf-handbook
+cp -r /path/to/ixdf-handbook-skill ~/.claude/skills/coding-conventions
 
 # …or symlink
-ln -s /path/to/ixdf-handbook-skill ~/.claude/skills/ixdf-handbook
+ln -s /path/to/ixdf-handbook-skill ~/.claude/skills/coding-conventions
 ```
 
-The skill directory must be named `ixdf-handbook` (matching the `name` in
+The skill directory must be named `coding-conventions` (matching the `name` in
 `SKILL.md`) and contain `SKILL.md` at its root. Once installed, Claude loads it
-automatically when you work on PHP/Laravel/SQL/JS/CSS code in an IxDF codebase
-or reference IxDF conventions.
+automatically when you work on PHP/Laravel/SQL/JS/CSS/Vue code or ask it to
+check code against these standards.

@@ -1,52 +1,48 @@
-# The IxDF Zen Code
+# Engineering philosophy
 
-The Interaction Design Foundation's engineering philosophy — the values and
-guiding principles of development in the IDF. Use this as the lens for *why*
-the conventions exist: every concrete rule in the other reference files serves
-one of these principles.
+The values behind these conventions — the *why* that the concrete rules in the
+other reference files serve. Use this as the lens when writing or reviewing
+code, especially to set the code-review mindset.
 
-> Source: published by IxDF as the "IxDF Zen Code" graphic, transcribed
-> verbatim. Four pillars: Development, Productivity, Team, Community.
+> Adapted from the IxDF "Zen Code" (handbook.ixdf.org).
 
-## </> Development
+## Development
 
-- We are a product-centric organization—so, we care deeply about long-term code quality: we maintain, improve and grow all our features. We never compromise on quality.
-- We have an action-based approach of continual improvement: We first do it, then do it right, then do it *better*.
-- We do frequent code reviews to improve and learn from each other. We're ultimately constructive in reviews.
-- We understand that constant learning and refactoring is fundamental for clean code.
-- We follow the boy scout principle: "Always leave the campground cleaner than you found it."
-- We believe in the broken windows theory; that's why we fix anything that's broken, as soon as we see it.
-- We code in a way that doesn't require anyone to read a document to understand it.
-- Our automated tests act as the missing documentation of our production code.
-- We use a language of commitment: We only say "yes" if we will actually do it.
-- We say "no" in instances where we forecast that we won't be able to live up to expectations.
-- We tell others about potential problems as soon as possible to give them the best chance to adjust.
+- Care about long-term code quality: maintain, improve, and grow features rather than bolting on. Don't compromise quality for short-term speed.
+- Improve continually in an action-based way: first do it, then do it right, then do it *better*.
+- Review code frequently to learn from one another, and keep reviews constructive.
+- Treat constant learning and refactoring as fundamental to clean code.
+- Follow the boy-scout rule: always leave the code cleaner than you found it.
+- Apply the broken-windows theory: fix anything broken as soon as you see it.
+- Write code clear enough that no one needs a separate document to understand it.
+- Let automated tests act as the missing documentation of production code.
+- Use a language of commitment: only say "yes" if it will actually be done.
+- Say "no" when you forecast you can't meet expectations.
+- Surface potential problems as early as possible so others can adjust.
 
-## ↗ Productivity
+## Productivity
 
-- We believe motivation and productivity come naturally when you work on something you're passionate about.
-- We value concentration and believe that interruptions, meetings, and egos can kill productivity.
-- We are action-oriented and strong believers in the maxim "ideas are worthless without execution."
-- We have enormous degrees of freedom because we are able to live up to that responsibility.
-- We finish what we have started; we don't feel good until we've carved a unicorn out of the monster.
-- We are "subversives" to a certain point—we understand small acts of defiance can lead to better outcomes.
-- We know that even small tasks can give us emotional rewards when we know why we are doing them.
-- We set audacious but achievable goals by breaking them into small and concrete plans.
-- We welcome critique; we use our mistakes in a constructive way to become stronger.
+- Expect motivation and productivity to follow naturally from meaningful work.
+- Protect focus: interruptions, needless meetings, and ego kill productivity.
+- Stay action-oriented — ideas are worthless without execution.
+- Pair high autonomy with the responsibility to live up to it.
+- Finish what you start; don't stop at "works on my machine."
+- Set audacious but achievable goals by breaking them into small, concrete steps.
+- Welcome critique and use mistakes constructively.
 
-## 👥 Team
+## Team
 
-- We celebrate each others' ideas—and encourage everyone to contribute.
-- We believe that creativity combined with motivation are the keys to success, rather than meaningless conformity.
-- We all have decision-making authority, and everyone in the team is committed to each other's success.
-- We have a flat hierarchy; everyone does everything possible to never fail one another.
-- We follow a set of norms in order to make everyone feel safe, excited, and motivated inside our team.
-- We don't punish anyone for making mistakes, since we are quick to be honest with each other.
-- We care about communication; we believe how we say things is as important as what we say.
+- Celebrate and build on each other's ideas; encourage everyone to contribute.
+- Combine creativity with motivation rather than enforcing conformity.
+- Share decision-making authority and stay committed to each other's success.
+- Keep the hierarchy flat and avoid failing one another.
+- Agree on norms that make everyone feel safe, excited, and motivated.
+- Don't punish honest mistakes; be quick to be honest with each other.
+- Communicate with care: *how* you say something matters as much as *what* you say.
 
-## ☕ Community
+## Product
 
-- We exist, because our community exists.
-- Our codebase reflects the high expectations of our community. Only a perfect codebase is good enough.
-- We constantly reshape our platform and codebase based on our community's needs. When code has solid architecture, changing requirements do not cause headaches or spaghetti.
-- We believe our platform and community will make the world a better place. We take the same learning-centric approach when coding: we think improving our skills will not only make us happier as individuals but also help us contribute to making the world a better place.
+- The codebase exists to serve the product and its users.
+- Hold the codebase to high standards — only a solid codebase is good enough.
+- Reshape the architecture as user needs change; solid architecture keeps changing requirements from turning into spaghetti.
+- Treat improving your craft as part of building something worthwhile.

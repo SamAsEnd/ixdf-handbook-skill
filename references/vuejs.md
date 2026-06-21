@@ -1,10 +1,9 @@
-# IxDF's Vue.js conventions
+# Vue.js coding conventions
 
-> Verbatim from handbook.ixdf.org `/library/frontend/conventions--vuejs.html`.
-> Code examples are reproduced exactly — the precise style is the point.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org). Rules and code examples preserved.
 
 These conventions are based on the official Vue.js style guide. Where a choice is given
-between various options, this document will explicitly state which one to pick within the IxDF codebases.
+between various options, this document explicitly states which one to pick.
 
 ## Use multi-word component names
 
@@ -337,7 +336,7 @@ Non-empty HTML attribute values should always be inside quotes.
 
 ## Directive shorthands
 
-Within the IxDF codebases, directive shorthands (`:` for `v-bind:`, `@` for `v-on:` and `#` for `v-slot`) should **always** be used. The rule is to either always use directive shorthands, or never - don't mix and match. We've chosen to use them.
+Directive shorthands (`:` for `v-bind:`, `@` for `v-on:` and `#` for `v-slot`) should **always** be used. The rule is to either always use directive shorthands, or never - don't mix and match. This standard uses them.
 
 **Bad**
 

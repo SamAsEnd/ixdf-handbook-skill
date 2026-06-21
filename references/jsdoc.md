@@ -1,9 +1,8 @@
-# IxDF's JSDoc Conventions
+# JSDoc coding conventions
 
-> Verbatim from handbook.ixdf.org `/library/frontend/conventions--jsdoc.html`.
-> Code examples are reproduced exactly — the precise style is the point.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org). Rules and code examples preserved.
 
-For JavaScript code documentation, we use JSDoc blocks.
+For JavaScript code documentation, use JSDoc blocks.
 There are a few type declarations standards in the JS ecosystem, namely:
 
 - JSDoc

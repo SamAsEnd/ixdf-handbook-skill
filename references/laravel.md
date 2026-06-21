@@ -1,11 +1,10 @@
-# IxDF's Laravel conventions
+# Laravel coding conventions
 
-> Verbatim from handbook.ixdf.org `/library/backend/conventions--laravel.html`.
-> Code examples are reproduced exactly — the precise style is the point.
+> Adapted from the IxDF Open Handbook (handbook.ixdf.org). Rules and code examples preserved.
 
 ## Introduction
 
-These conventions aim to standardize our Laravel development practices, focusing on:
+These conventions standardize Laravel development practices, focusing on:
 
 1. Reducing ambiguity
 1. Enhancing consistency
@@ -650,7 +649,7 @@ Bus::dispatch(new YouJob($argument));
 ### Minimize the number of traits
 
 By default, Laravel adds few traits to a new Event class, even if it's not needed in your particular case.
-We fixed it in our custom stub file for Event, but it's still better to control traits more explicitly.
+Consider a custom stub file for Event, but it's still better to control traits more explicitly.
 
 ```diff
 -use Dispatchable, InteractsWithSockets, SerializesModels;
@@ -669,10 +668,10 @@ Best Practices:
 
 ## Configs
 
-Use custom config files with your brand prefix (like `ixdf_`) to separate custom config vars from Laravel's and 3rd party packages ones.
+Use custom config files with your brand prefix (e.g. `app_`) to separate custom config vars from Laravel's and 3rd party packages ones.
 It will also help you to migrate to new Laravel versions by having fewer conflicts/customizations.
 
-Usually we have one config file per Module.
+Usually one config file per Module.
 
 ## Security
 

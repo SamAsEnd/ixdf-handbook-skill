@@ -16,11 +16,6 @@ Use `postcss-preset-env` and CSS features from stage 3+.
 
 Use ITCSS: a superset of the BEM CSS methodology.
 
-- ITCSS architecture
-- ITCSS: Harry Roberts - Managing CSS Projects with ITCSS (video)
-- BEM quick-start
-- Battling BEM CSS: 10 Common Problems And How To Avoid Them
-
 Additionally, prefer camelCase, as follows:
 
 ```css
@@ -34,7 +29,7 @@ Additionally, prefer camelCase, as follows:
 
 ## Utility classes
 
-Along with BEM-based classes, use utility classes. For all components and page-specific classes use BEM, but for utility classes follow Tailwind 3. This makes it easier for any new developer to come into the project and know classnames without even having to go through the docs. Examples of utility classes
+Along with BEM-based classes, use utility classes. For all components and page-specific classes use BEM, but for utility classes follow Tailwind 3. This makes it easier for any new developer to come into the project and know classnames without even having to go through the docs. Examples of utility classes:
 
 ```html
 <div class="flex justify-center">
@@ -50,7 +45,7 @@ Whenever a function can be performed using utility classes, then the utility cla
 ```html
 <div class="blockName p-large">
     <section class="mb-small background-neutral-04"></section>
-    <article class="mb-small">
+    <article class="mb-small"></article>
 </div>
 ```
 
@@ -63,8 +58,6 @@ Sometimes a page will require its custom CSS, and in that case, it is good to co
     <!-- card content -->
 </article>
 ```
-
-This article provides excellent guidelines for using BEM, utility classes and using them together.
 
 ## Files naming conventions
 

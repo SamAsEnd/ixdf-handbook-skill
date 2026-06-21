@@ -16,10 +16,10 @@ The default behavior for default values of timestamps in MySQL and/or MariaDB di
 See MySQL 5.7 Reference Manual for more details.
 Note, `explicit_defaults_for_timestamp` is disabled by default.
 
-When we read DATETIME, we should always be aware about timezone, at least we should be sure that DATETIME uses a timezone you expect to receive.
+When reading a `DATETIME`, always be aware of the timezone — at minimum, be sure the `DATETIME` uses the timezone you expect to receive.
 
-Let's review a common edge case: daylight saving. On the same day, it's possible to have the same time twice,
-and when you compare times, you should understand which time is greater. TIMESTAMP provides this opportunity, DATETIME not.
+Consider a common edge case: daylight saving. On the same day, it's possible to have the same time twice,
+and when you compare times, you need to understand which time is greater. `TIMESTAMP` provides this; `DATETIME` does not.
 
 1. Sunday, 7 November 2021, 02:00:00 clocks are turned backward 1 hour to:
 1. Sunday, 7 November 2021, 01:00:00 local standard time instead.
@@ -32,11 +32,8 @@ Year 2038 problem caused by the limitations of signed 32-bit integer
 that used to store timestamps in a lot of popular DB engines (including MySQL).
 The latest possible date is `03:14:07 UTC on 19 January 2038` ((2^31)-1 = 2,147,483,647 seconds after 1 January 1970).
 
-Should we care about this problem? — Yes and no. Currently, we don't have any data-flows and requirements to store any
-info in DB with dates close to 2038 year (it's possible to try to create a Meetup far in the future, not it's not critical).
-Current possible option is to use `unsigned biginteger` (2^64 - 1) date type.
-But we expect that closer to 2035 a lot of companies will start to work on this problem, we'll have more solutions and options
-to deal with it, so we decided to postpone solving this problem.
+If an application needs to store dates beyond 2038 (or wants to avoid the 32-bit limit entirely),
+store the value as an `unsigned biginteger` (2^64 - 1) instead of a 32-bit timestamp.
 
 ## Coding style
 

@@ -5,7 +5,7 @@
 ## Introduction
 
 These PHP coding guidelines favor a Java-like approach: less magic, more types.
-We prioritize explicit, strongly-typed code to enhance clarity, IDE support, and static analysis capabilities.
+Prioritize explicit, strongly-typed code to improve clarity, IDE support, and static analysis.
 
 Key principles:
 
@@ -14,7 +14,7 @@ Key principles:
 - Optimize for IDE and static analyzer support
 
 This guide assumes familiarity with PHP 8.x features and modern development practices.
-It focuses on our specific conventions and rationale, rather than explaining basic concepts.
+It focuses on specific conventions and their rationale, rather than explaining basic concepts.
 
 ## Code Style and Tools
 

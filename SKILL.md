@@ -1,11 +1,11 @@
 ---
 name: coding-conventions
 description: >-
-  Coding conventions and best practices for PHP, Laravel (Eloquent, validation,
-  security), SQL, JavaScript (async/await, JSDoc), CSS (BEM/ITCSS), and Vue.js
-  components. Use when writing, reviewing, or refactoring backend or frontend
-  web code, checking code against these standards, or applying SOLID/Clean Code
-  principles. Adapted from the IxDF Open Handbook.
+  House coding standard for Laravel + JavaScript/Vue web projects: conventions
+  for PHP, Laravel, SQL, JavaScript, JSDoc, CSS, and Vue.js. Use when writing,
+  reviewing, or refactoring code in such a project, or checking it against this
+  standard. Best fit for PHP/Laravel back ends and Vue front ends; not meant for
+  other languages or frameworks.
 ---
 
 # Coding conventions
@@ -27,47 +27,21 @@ When reviewing, cite the specific rule from the relevant reference.
 
 | You are working on… | Read |
 | --- | --- |
-| PHP (types, OOP, enums, docblocks, strings, exceptions, regex, testing/QA, security, performance) | `references/php.md` |
-| Laravel (Eloquent, DI/facades, migrations, controllers, routing, validation, Blade, jobs, events, config, security) | `references/laravel.md` |
+| PHP (types, OOP, exceptions, testing, security, …) | `references/php.md` |
+| Laravel (Eloquent, controllers, routing, validation, security, …) | `references/laravel.md` |
 | Database / SQL (DATETIME vs TIMESTAMP, SQL style) | `references/sql.md` |
-| JavaScript (style, ESLint, async/await, DOM, destructuring, explicit type defs) | `references/js.md` |
+| JavaScript (style, async/await, DOM, destructuring) | `references/js.md` |
 | JSDoc type annotations | `references/jsdoc.md` |
 | CSS / PostCSS (ITCSS + BEM, utility classes, naming) | `references/css.md` |
-| Vue.js components (SFCs, props & casing, naming, templates, `v-if`/`v-for`, base components) | `references/vuejs.md` |
-| The "why" — engineering philosophy & code-review mindset | `references/zen-code.md` |
-| Backend reference at large (Clean Code PHP, SOLID, recommended reading) | `references/backend.md` |
-| Frontend reference at large (Clean Code JS, #UseThePlatform, recommended reading) | `references/frontend.md` |
+| Vue.js components (SFCs, props, naming, templates) | `references/vuejs.md` |
+| Backend design principles (Clean Code, SOLID) | `references/backend.md` |
+| Frontend design principles (Clean Code, UseThePlatform) | `references/frontend.md` |
+| The "why" — engineering philosophy & review mindset | `references/zen-code.md` |
 
 For a cross-cutting task (e.g. a Laravel feature with a Vue component and a
 migration), read each relevant reference. For a code review, also skim
-`references/zen-code.md` to set the reviewing mindset.
-
-## Conventions at a glance
-
-These are pointers, not the full rules — open the reference before applying.
-
-- **PHP** — Java-like, less magic / more types: `declare(strict_types=1)`,
-  explicit property/param/return types, `final` classes + `private` methods by
-  default, named constructors, type-casting over `intval()`, string
-  interpolation with `{}`. (`php.md`)
-- **Laravel** — single-action invokable controllers (no base class), Action
-  classes, `Model::query()`, explicit routes (no `Route::resource`), kebab-case
-  URLs / camelCase route params & names, array-notation validation, `__()` for
-  translations, security (SQL injection / XSS / CSRF / mass assignment).
-  (`laravel.md`)
-- **SQL** — `DATETIME` for datetime values, `TIMESTAMP` for metadata; uppercase
-  keywords. (`sql.md`)
-- **JS** — `const` over `let`, never `var`; `function` keyword for declarations;
-  `===` always; async/await; `data-*` attribute selectors; JSDoc for types.
-  (`js.md`, `jsdoc.md`)
-- **CSS** — ITCSS (superset of BEM) with camelCase block names, Tailwind-3-style
-  utility classes, minimal PostCSS nesting. (`css.md`)
-- **Vue** — multi-word PascalCase component names, detailed prop definitions,
-  `:key` with `v-for` (never `v-if` on the same element), always use directive
-  shorthands, `<script>`/`<template>`/`<style>` order. (`vuejs.md`)
-- **Engineering philosophy** — product-centric, never compromise on quality;
-  do it, then do it right, then do it better; boy-scout & broken-windows;
-  self-documenting code + tests as the missing documentation. (`zen-code.md`)
+`references/zen-code.md` to set the reviewing mindset. Don't summarize a rule
+from this table — open the file and apply the actual rule and its examples.
 
 ## Scope
 

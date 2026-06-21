@@ -9,9 +9,8 @@ There are a few type declarations standards in the JS ecosystem, namely:
 - Google Closure Compiler
 - TypeScript
 
-We use the most compatible and least confusing options from all of them.
-Most likely, your IDE and tools we use also support all of them.
-This document is created to avoid confusion and increase consistency.
+This standard picks the most compatible and least confusing options from all of them —
+options your IDE and tooling most likely already support — to avoid confusion and increase consistency.
 
 ## JSDoc vs. PHPDoc
 
@@ -69,7 +68,7 @@ Use lowercase notation:
 /** @param {string|null} userName */
 /** @param {HTMLElement|null} element */
 
-// Not nullable (we don't use this syntax: all types are not nullable by default (except null) according to our conventions)
+// Not nullable (don't use this syntax: all types are non-nullable by default (except null) under this standard)
 /** @param {!string} userName */
 /** @param {!HTMLElement} element */
 ```
@@ -78,7 +77,7 @@ Use lowercase notation:
 >
 > There is confusion around this, both TypeScript and Closure compiler treat scalars as not nullables by default,
 > but Closure treats Instance Types as nullable (TypeScript doesn't).
-> We have chosen the TypeScript way here.
+> This standard follows the TypeScript way here.
 
 ### Optional parameters
 
@@ -133,8 +132,8 @@ export function wrapByArray(thing) {
 }
 ```
 
-Note, we use TypeScript/Closure notation for generics: `{Array<string>}`.
-We do not use the traditional JSDoc syntax: `{Array.<string>}` (the dot is the only difference).
+Note: use TypeScript/Closure notation for generics: `{Array<string>}`.
+Do not use the traditional JSDoc syntax: `{Array.<string>}` (the dot is the only difference).
 
 ### Custom types
 

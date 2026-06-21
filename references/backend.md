@@ -1,62 +1,43 @@
-# Backend reference overview
+# Backend principles (Clean Code & SOLID)
 
 > Adapted from the IxDF Open Handbook (handbook.ixdf.org `/library/backend/`).
 
-The PHP and Laravel conventions have dedicated reference files; the
-supplementary backend material (Clean Code, SOLID, recommended reading) is
-summarized here with links back to the source.
-
-## Contents
-
-- **PHP conventions** → see `php.md`
-- **Laravel conventions** → see `laravel.md`
-- **Clean Code Principles for PHP** — summarized below
-- **S.O.L.I.D. Principles for PHP** — summarized below
-- **Recommended reading** — summarized below
+Cross-cutting backend principles that the PHP and Laravel conventions build on.
+The concrete rules live in `php.md` and `laravel.md`; this file is the design
+checklist to apply when writing or reviewing PHP, especially during refactors
+and architecture reviews.
 
 ## Clean Code for PHP
 
-`https://handbook.ixdf.org/library/backend/clean-code-php.html`
-
-Software engineering principles from Robert C. Martin's *Clean Code*, adapted
-for PHP (7.1+). Read the full page before doing a substantial PHP refactor — it
-has many before/after code examples. Sections:
+Software engineering principles from Robert C. Martin's *Clean Code*, applied to
+modern PHP. Use as a review checklist:
 
 - **Variables** — meaningful & pronounceable names; same vocabulary for the same type; searchable names; explanatory variables; avoid deep nesting / return early; avoid mental mapping; don't add unneeded context; default arguments instead of short-circuiting/conditionals.
-- **Comparison** — use identical comparison (`===`); null coalescing operator.
-- **Functions** — 2 or fewer arguments ideally; names say what they do; one level of abstraction; don't use flags as parameters; avoid side effects; names describe side effects; don't write to global functions; don't use a Singleton pattern; encapsulate conditionals; avoid negative conditionals; avoid conditionals (polymorphism); avoid type-checking; remove dead code.
-- **Objects and Data Structures** — use object encapsulation; make members private/protected.
-- **Classes** — prefer composition over inheritance; avoid fluent interfaces; prefer final classes.
-- **Tests** — don't ship insufficient tests; use a coverage tool; don't skip trivial tests; an ignored test is a question about an ambiguity; test boundary conditions; exhaustively test near bugs; patterns of failure are revealing; test coverage patterns can be revealing; tests should be fast.
-- **SOLID** — the five principles (see SOLID page).
-- **Don't repeat yourself (DRY)**.
+- **Comparison** — use identical comparison (`===`); use the null coalescing operator.
+- **Functions** — 2 or fewer arguments ideally; names say what they do; one level of abstraction per function; don't use flags as parameters; avoid side effects; name functions for their side effects; don't write to global state; avoid the Singleton pattern; encapsulate conditionals; avoid negative conditionals; replace conditionals with polymorphism; avoid type-checking; remove dead code.
+- **Objects and Data Structures** — encapsulate; make members private/protected.
+- **Classes** — prefer composition over inheritance; avoid fluent interfaces; prefer `final` classes.
+- **Tests** — don't ship insufficient tests; use a coverage tool; don't skip "trivial" tests; an ignored test is a question about an ambiguity; test boundary conditions; exhaustively test near bugs; patterns of failure are revealing; tests should be fast.
+- **DRY** — don't repeat yourself.
 
 ## S.O.L.I.D. Principles for PHP
 
-`https://handbook.ixdf.org/library/backend/SOLID.html`
+Five principles to guide class and module design:
 
-> Five agile principles that should guide you every time you write code.
+1. **SRP — Single Responsibility**: a class should have one, and only one, reason to change.
+2. **OCP — Open/Closed**: open for extension, closed for modification.
+3. **LSP — Liskov Substitution**: subtypes must be substitutable for their base types.
+4. **ISP — Interface Segregation**: prefer many small, client-specific interfaces over one fat interface.
+5. **DIP — Dependency Inversion**: depend on abstractions, not concretions.
 
-1. **SRP**: Single Responsibility Principle — "A class should have one, and only one, reason to change." About actors and high-level architecture.
-2. **OCP**: Open Closed Principle — open for extension, closed for modification.
-3. **LSP**: Liskov Substitution Principle — subtypes must be substitutable for their base types.
-4. **ISP**: Interface Segregation Principle — prefer many small, client-specific interfaces.
-5. **DIP**: Dependency Inversion Principle — depend on abstractions, not concretions.
+Apply these when designing class structure or reviewing architecture.
 
-Each principle on the page has a worked PHP example and a conclusion. Read the
-full page when designing class structure or reviewing architecture.
+## Further reading
 
-## Recommended reading (back-end)
-
-`https://handbook.ixdf.org/library/backend/literature.html`
-
-A curated reading list for backend developers. Highlights:
-
-- Classic programming: *Clean Code* (Robert C. Martin) and/or *Code Complete, 2nd ed.* (Steve McConnell).
-- Framework: official Laravel documentation.
-- Design Patterns (GoF / *Head First Design Patterns* / Refactoring.Guru).
-- Server management: *Servers for Hackers* (Chris Fidao).
-- Clean Architecture (Robert C. Martin).
-- Topics: SOLID; KISS, YAGNI & DRY.
-- Optional: TDD in Laravel; *The Pragmatic Programmer*; *Domain-Driven Design Distilled*.
-- Subscriptions: PHP Annotated Monthly, Laravel News; Laracon EU / PHP UK Conference (YouTube); blogs by Freek (freek.dev), Brent Roose (stitcher.io), Tim MacDonald.
+- *Clean Code* — Robert C. Martin
+- *Code Complete, 2nd ed.* — Steve McConnell
+- *Clean Architecture* — Robert C. Martin
+- *The Pragmatic Programmer*
+- *Domain-Driven Design Distilled*
+- Design Patterns (GoF) / *Head First Design Patterns*
+- Official Laravel documentation

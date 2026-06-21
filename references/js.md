@@ -174,8 +174,8 @@ if (response) {
 
 ## Interacting with the DOM
 
-Many times we will need to select DOM elements in our JS, there can be multiple approaches for getting the DOM element.
-But for consistency and clarity purposes, you SHOULD use data attributes as selectors.
+Selecting DOM elements can be done in multiple ways.
+For consistency and clarity, you SHOULD use data attributes as selectors.
 
 ```html
 <div class="card" data-course-card>...</div>
@@ -200,5 +200,5 @@ const subscribeForm = document.getElementById('subscribe-form');
 Use `@route` annotations/comments to specify Laravel route names.
 
 Example: `@route 'api.course.enrollment.store'`.
-It solves a problem when we change the URL for a route on back-end (where we use named routes)
-but forget to change it in JS code (where we may hardcode it).
+It solves the problem of changing a route's URL on the back-end (where named routes are used)
+but forgetting to change it in JS code (where it may be hardcoded).

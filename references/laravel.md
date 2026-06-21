@@ -12,13 +12,13 @@ These conventions standardize Laravel development practices, focusing on:
 
 ### Strategy
 
-1. **Consistency is Key**: When Laravel offers multiple approaches, we define a single, consistent method in these conventions.
+1. **Consistency is Key**: When Laravel offers multiple approaches, these conventions define a single, consistent method.
 1. **Performance and Scalability**: Adopt patterns that enhance application performance and maintainability as it scales.
 1. **Security-First Mindset**: Incorporate security best practices throughout the development process.
 1. **Leverage Laravel's Intentions**: Maximize the use of native Laravel features and official packages. Deviate only with clear justification.
 
 This guide assumes familiarity with the latest Laravel version and modern PHP development practices.
-It focuses on our specific conventions and rationales rather than explaining basic concepts.
+It focuses on specific conventions and their rationale rather than explaining basic concepts.
 
 ## Project Structure
 
@@ -283,7 +283,7 @@ This allows using global on-error handlers, e.g. for automated reporting about f
 
 One of the main goals of classes in OOPs is to encapsulate data and behavior.
 For controllers, there is usually nothing to encapsulate and reuses between actions (public methods);
-for this reason, we prefer to have one action per controller.
+for this reason, prefer one action per controller.
 
 ```php
 final class ShowMemberProfileController
@@ -341,7 +341,7 @@ Such Controller classes have access to the application context (Request, Cache, 
 extract the data from the context, validate it and pass to the Action class.
 On this layer, you can do validation, authorization, get session data and some cache, and then pass the data to the Action(s).
 
-Some notes on our implementation:
+Some notes on the implementation:
 
 - Action classes are final and readonly
 - Action classes do not extend any base class
@@ -494,7 +494,7 @@ Route::get('members/{memberId}', MemberProfileShowController::class);
 
 ### Verbs
 
-All routes have an HTTP verb; that's why we put the verb first when defining a route.
+All routes have an HTTP verb; that's why the verb comes first when defining a route.
 It makes a group of routes very readable. Any other route options MUST come after it.
 
 ```php
@@ -656,7 +656,7 @@ Consider a custom stub file for Event, but it's still better to control traits m
 +use SerializesModels; // only if the Event will be used with Queued Event Listeners
 ```
 
-- `Dispatchable` is to add static methods to simplify event dispatching, like `YourEvent::dispatch()`. We do not use this syntax, so we don't need this trait. Please use `\Illuminate\Support\Facades\Event` facade instead, e.g. `Event::dispatch(new YourEvent())`.
+- `Dispatchable` adds static methods to simplify event dispatching, like `YourEvent::dispatch()`. This syntax is not used under this standard, so the trait isn't needed. Use the `\Illuminate\Support\Facades\Event` facade instead, e.g. `Event::dispatch(new YourEvent())`.
 - `SerializesModels` is to gracefully serialize any Eloquent models if the event object contains Eloquent models and going to be serialized using PHP's `serialize` function, such as when utilizing queued listeners.
 - `InteractsWithSockets` is for broadcasting only, e.g. using Laravel Echo.
 
@@ -728,8 +728,8 @@ Since Laravel uses `$userId` here to query that database and `$userId` is not es
 
 ##### Case 1: Making the validation rule optional
 
-The simplest thing that we can do here is to send a request with ID = `10|sometimes`,
-which will alter the validation rule to `required|unique:users,username,10|sometimes` and will allow us to not skip the username in the request data,
+The simplest exploit here is to send a request with ID = `10|sometimes`,
+which alters the validation rule to `required|unique:users,username,10|sometimes` and allows the username to be skipped in the request data;
 depending on your application business logic, a bypass like this might create a security issue.
 
 ##### Case 2: DDOS the server by creating an evil REGEX validation rule
@@ -762,8 +762,8 @@ PUT /api/users/1,id,name,444|unique:users,secret_col_name_here
 }
 ```
 
-But important to mention, since using unique, we are able to provide both custom column name
-and values (values are not going through PDO parameter binding), the possibilities of SQL injection here could be not limited
+It's important to mention that since `unique` accepts both a custom column name
+and values (values do not go through PDO parameter binding), the possibilities of SQL injection here may not be limited
 to just a simple attack vector mentioned above.
 
 Resume: The best prevention here is to not use user-provided data to create a validation rule.
@@ -812,7 +812,7 @@ Sometimes you need to output a text that contains HTML, and for it you will use 
 <div>{!! $htmlDescription !!}</div>
 ```
 
-In this case Laravel can't do anything for you and if the `$htmlDescription` contains JavaScript code, it will be executed as-is and we will get an XSS attack.
+In this case Laravel can't do anything for you, and if the `$htmlDescription` contains JavaScript code, it will be executed as-is, resulting in an XSS attack.
 
 Prevention tips:
 

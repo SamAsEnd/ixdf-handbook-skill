@@ -8,14 +8,14 @@ the Interaction Design Foundation (IxDF) Open Handbook (see **Source** below).
 
 ## What's inside
 
-- **`SKILL.md`** — the skill entry point: scope, when to read which reference,
-  and conventions at a glance.
+- **`SKILL.md`** — the skill entry point: a lean index that routes to the right
+  reference, plus scope.
 - **`references/`** — the detail, one file per area, loaded on demand:
   - `php.md`, `laravel.md`, `sql.md` — backend conventions
   - `js.md`, `jsdoc.md`, `css.md`, `vuejs.md` — frontend conventions
+  - `backend.md`, `frontend.md` — cross-cutting design principles (Clean Code,
+    SOLID, UseThePlatform) as self-contained review checklists
   - `zen-code.md` — engineering philosophy (code-review mindset)
-  - `backend.md`, `frontend.md` — reference overviews (Clean Code PHP/JS, SOLID,
-    #UseThePlatform, recommended reading), summarized with links
 
 The convention files preserve their good/bad code examples, because the exact
 style is the point.
